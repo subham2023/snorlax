@@ -1,0 +1,49 @@
+# Environment & secrets
+.env
+.env.local
+.env.*
+
+# Archives
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+eggs/
+*.whl
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Database (local user data)
+*.db
+*.sqlite3
+
+# Research Agent local config
+.research_agent/
+
+# Logs
+*.log
+
+# Gemini agent artifacts
+.gemini/

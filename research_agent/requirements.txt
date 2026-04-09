@@ -1,0 +1,11 @@
+typer[all]
+rich
+httpx
+requests
+tqdm
+beautifulsoup4
+lxml
+feedparser
+scholarly
+python-dotenv
+toml
